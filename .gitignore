@@ -1,0 +1,36 @@
+# apple inputs & anything derived from them — never commit
+*.apk
+*.aab
+*.apks
+*.xapk
+*.dex
+*.so
+input/
+work/
+dist/
+out/
+apk-analysis/
+decompiled/
+# signing — keys live outside the repo
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+# secrets / local config
+.env
+.env.*
+!.env.example
+*.token
+# toolchain & build caches (toolchain/ holds scripts + notes only)
+toolchain/sdk/
+toolchain/*.zip
+toolchain/*.jar
+.gradle/
+build/
+local.properties
+
+toolchain/gradle-*/
+toolchain/*.log
+toolchain/licenses/

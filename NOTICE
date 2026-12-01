@@ -1,0 +1,11 @@
+applemusic-m3e — copyright djungelskog-clanker contributors, MIT (see LICENSE).
+
+"Apple Music" is a trademark of Apple Inc. This project is not affiliated
+with, sponsored or endorsed by Apple Inc. The MIT licence in this repository
+covers only code and documentation written for this project; it grants no
+rights in Apple Music, any Apple code or assets, Apple artwork, or any
+third-party content played through the official app.
+
+Bundled dependency licences (Apache-2.0 unless noted) remain with their
+respective projects: Jetpack Compose / Material 3 / Media3 (Google),
+Kotlin (JetBrains), Coil (Coil Contributors).
